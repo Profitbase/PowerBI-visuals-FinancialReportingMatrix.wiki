@@ -1,4 +1,4 @@
-Premium feature
+_**#Premium feature**_  
 
 Custom columns enable report authors to easily add calculated columns to a report without having to edit the data model or create complex DAX queries. 
 
