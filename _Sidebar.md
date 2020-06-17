@@ -6,3 +6,4 @@
   * [Allow or deny expansion for individual rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Allow-or-deny-expansion-for-individual-rows)
 * [Custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
+  * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
