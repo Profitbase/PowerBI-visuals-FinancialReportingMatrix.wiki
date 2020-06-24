@@ -1,3 +1,4 @@
+* [Home](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki)
 * [Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual)
 * [Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)
 * [Row expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion)  
