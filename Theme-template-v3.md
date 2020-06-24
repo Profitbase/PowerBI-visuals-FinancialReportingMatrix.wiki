@@ -1,4 +1,4 @@
-The JSON data below shows all properties of the Financial Reporting Matrix that can be themed, along with all valid values for each property.  
+The JSON definition below shows all properties of the Financial Reporting Matrix that can be themed, along with all valid values for each property.  
 
 A few things to note:
 - \<empty> means empty string "" (two double quotes with no whitespace)  
