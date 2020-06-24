@@ -3,7 +3,7 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
 ### Table of Contents
 * [Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual)
 * [Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)
-* [Column styling]()
+* [Column styling](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-styling)
   * [Column headers style - general](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-headers-style)
   * [Individual column styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Individual-column-styles)
 * [Row expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion)  
