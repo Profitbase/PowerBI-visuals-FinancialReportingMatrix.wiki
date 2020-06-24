@@ -28,6 +28,7 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
 * [Custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
+* [Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)
 * [Calculations]()
   * [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)  
   * [Financial functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Financial-functions)  
@@ -37,4 +38,3 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
   * [Logical functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Logical-functions)  
   * [Math functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Math-functions)  
   * [Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)
-* [Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)
