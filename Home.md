@@ -33,7 +33,7 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
 * [Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)
 * [Applied steps](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps)
-* [Calculations]()
+* [Calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Calculations)
   * [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)  
   * [Financial functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Financial-functions)  
   * [Operators](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Operators)  
