@@ -58,8 +58,7 @@ Returns true if evaluation of expression results in an error
 **IFERROR(\<check-expression\>,\<replacement-expression\>)**  
 If check-expression results in an error, returns replacement-expression, otherwise check-expression is returned.  
 
-**ISNULLOREMPTYSTR(\<expression\>)**  
-**IsNullOrEmptyStr(\<expression\>)**  
+**ISNULLOREMPTYSTR(\<expression\>) | IsNullOrEmptyStr(\<expression\>)**  
 Returns true if expression is null or an empty string  
 ```
 Example
