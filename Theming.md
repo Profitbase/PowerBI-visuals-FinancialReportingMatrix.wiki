@@ -1,0 +1,1 @@
+As any other Power BI visual, Financial Reporting Matrix can be themed using a JSON theme file.
