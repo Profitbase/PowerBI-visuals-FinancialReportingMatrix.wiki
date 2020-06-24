@@ -43,4 +43,4 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
   * [Math functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Math-functions)  
   * [Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)
 * [Theming](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming)
-  * [Theme template (version 3)]()
+  * [Theme template (version 3)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3)
