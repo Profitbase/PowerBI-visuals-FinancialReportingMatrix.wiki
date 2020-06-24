@@ -25,6 +25,7 @@
 * [Custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
-* [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)
+* [Calculations]()
+  * [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)
   * [Most used functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Most-used-functions)
 * [Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)
