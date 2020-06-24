@@ -3,6 +3,7 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
 ### Table of Contents
 * [Getting started](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started)
   * [Get the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-the-visual)
+  * [Video tutorials] ()
   * [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help)
 * [Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual)
 * [Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)
