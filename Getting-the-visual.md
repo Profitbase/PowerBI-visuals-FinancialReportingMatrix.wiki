@@ -1,5 +1,15 @@
 ### Get the visual from AppSource
 
 
-### Download and import from Github
+### Download and install from Github
 
+The most recent version is always available for download from Github long before it's available on AppSource.  
+[You can download the most recent version from here](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/releases).  
+
+Once you have downloaded the .pbix-file to disk, do the following to start using it:  
+1) Go into your **Power BI admin portal** and register the visual as an **Organizational visual**.  
+```
+NOTE!! DO NOT try to import the visual from file to Power BI Desktop or Power BI Service.  
+Power BI will just pull down the latest version from AppSource and ignore the file.
+```  
+2) Switch to your development tool (PBI Desktop or Service), choose "Get more visuals" from the Visualizations pane and import the visual from **My organization** instead of AppSource.
