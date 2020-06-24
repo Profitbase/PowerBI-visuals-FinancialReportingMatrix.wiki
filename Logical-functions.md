@@ -2,6 +2,10 @@
 ## Logical functions  
 
 **IF(\<condition\>,\<true-expression\>,\<false-expression\>)**  
+```
+Example
+IF(1 == 2, "Condition is true", "Condition is false") returns "Condition is false".
+```
 
 **NOT(\<expression\>)**  
 
