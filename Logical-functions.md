@@ -8,6 +8,10 @@ IF(1 == 2, "Condition is true", "Condition is false") returns "Condition is fals
 ```
 
 **NOT(\<expression\>)**  
+```
+Example  
+NOT(true) returns false
+```
 
 **COALESCE(…args)**  
 Returns the first argument that is not null.  
