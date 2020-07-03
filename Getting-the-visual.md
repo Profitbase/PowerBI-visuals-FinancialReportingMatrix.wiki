@@ -1,7 +1,7 @@
 ### Get the visual from AppSource
 
 
-### Download and install from Github
+### Download and install the latest version from Github
 
 The most recent version is always available for download from Github long before it's available on AppSource.  
 [You can download the most recent version from here](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/releases).  
