@@ -20,7 +20,7 @@
   * [Column subtotals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals)
 * [Column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-expansion)
   * [Enable column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Enable-column-expansion)  
-  * [Default expansion]()
+  * [Default expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-column-expansion)
 * [Values options](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Values-options)  
   * [Scale units](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Scale-units)   
   * [Negative values formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Negative-values-formatting)  
