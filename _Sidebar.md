@@ -32,6 +32,7 @@
 * [Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)
 * [Formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Formatting)
   * [Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting)
+  * [Cell formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Format-function)
 * [Custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
