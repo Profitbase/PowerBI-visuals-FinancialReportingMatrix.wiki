@@ -1,6 +1,6 @@
+_**#Premium feature**_  
 
-
-1) In the Formatting pane, enable Column expansion by switching the toggle to **On** 
+1) In the Formatting pane, enable column expansion by switching the toggle to **On** 
 
 ![Enable column expansion](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/EnableColumnExpansion.PNG)
 
