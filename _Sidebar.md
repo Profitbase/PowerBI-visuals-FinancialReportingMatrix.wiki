@@ -19,7 +19,7 @@
   * [Row grand totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-grand-totals)   
   * [Column subtotals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals)
 * [Column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-expansion)
-  * [Enable column expansion]()  
+  * [Enable column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Enable-column-expansion)  
   * [Default expand state]()
 * [Values options](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Values-options)  
   * [Scale units](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Scale-units)   
