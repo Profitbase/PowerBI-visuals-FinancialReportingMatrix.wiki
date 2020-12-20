@@ -1,6 +1,7 @@
 Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!  
 
 ### Table of Contents
+* [Home](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki)
 * [Getting started](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started)
   * [Get the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-the-visual)
   * [Video tutorials](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Video-tutorials)
@@ -20,6 +21,9 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
 * [Row and Column totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Column-totals)  
   * [Row grand totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-grand-totals)   
   * [Column subtotals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals)
+* [Column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-expansion)
+  * [Enable column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Enable-column-expansion)  
+  * [Default expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-column-expansion)
 * [Values options](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Values-options)  
   * [Scale units](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Scale-units)   
   * [Negative values formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Negative-values-formatting)  
