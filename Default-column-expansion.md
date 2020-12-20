@@ -1,4 +1,7 @@
 _**#Premium feature**_  
 
-You can specify to which level columns should be expanded when the report is opened by a user. When this feature is enabled, it will override the expansion state that the visual had when the report was saved by the report author.
+You can specify whether or not columns should be automatically expanded to a specific level when the visual is loaded. This option is set by toggling **Column expansion** -> **Default expand columns** On or Off and setting the **Expand to level** property to some number.
 
+Note that if this option is enabled, it will override any custom expansion state set for the columns when a report is saved.
+
+![Default expand columns](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/DefaultExpandColumns_Example.PNG)
