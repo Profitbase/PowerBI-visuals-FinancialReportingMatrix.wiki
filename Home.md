@@ -10,6 +10,7 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
 * [Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)
 * [Column styling](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-styling)
   * [Column headers style - general](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-headers-style)
+  * [Enable grid lines](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-header-grid-lines)
   * [Individual column styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Individual-column-styles)
 * [Row expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion)  
   * [Default expand rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-expand-rows)   
@@ -49,3 +50,4 @@ Welcome to the PowerBI-visuals-FinancialReportingMatrix wiki!
   * [Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)
 * [Theming](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming)
   * [Theme template (version 3)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3)
+
