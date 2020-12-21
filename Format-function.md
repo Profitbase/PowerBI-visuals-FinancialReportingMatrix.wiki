@@ -11,7 +11,8 @@ This example shows how to apply a custom format string to specific cells in a co
 In particular, we want to apply a custom format string to the cells of the **Sales** and **Accounts Receivables** lines.
 
 1) Go to Edit mode
-2) Right-click the column header that you want to apply custom formatting to, then choose "Add column formula"
+2) Right-click the column header that you want to apply custom formatting to, then choose "Add column formula"  
+
 ![Add column formula](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/FormatFunction_Example_Step1.PNG)  
 
 3) In the Formula editor, enter the following formula:   
