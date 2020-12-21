@@ -21,3 +21,10 @@ You get the [Column] token ([Jan] in this example) into the formula at the curre
 
 ![Write formula](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/FormatFunction_Example_Step2.PNG)
 
+ 
+  
+**Note!**
+In this example, the [Jan], [Feb], etc columns all come from the Actuals field in the Values bucket, so the rule will apply to all the Actuals columns (Jan, Feb, Mar, etc), not just Jan which we right clicked.  
+
+![example](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/FormatFunction_Example_Step3.PNG)
+
