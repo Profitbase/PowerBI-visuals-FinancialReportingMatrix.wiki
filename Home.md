@@ -33,7 +33,9 @@ Welcome to the Financial Reporting Matrix wiki!
 * [Custom subtotals - rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows)
 * [Row styles - appearance](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles)
 * [Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)
-* [Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting)
+* [Formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Formatting)
+  * [Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting)
+  * [Cell formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Format-function)
 * [Custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
@@ -50,4 +52,3 @@ Welcome to the Financial Reporting Matrix wiki!
   * [Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)
 * [Theming](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming)
   * [Theme template (version 3)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3)
-
