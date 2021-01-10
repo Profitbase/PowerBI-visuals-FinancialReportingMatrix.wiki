@@ -8,6 +8,6 @@ If you have multiple Value columns, you get one Total column for each of them. F
 To control the caption of each total column, you can use the **Value total label** field to specify the text that you want to display as the caption.  
 You get the name of the Value column (for example "Budget") by using the **{{Value}}** token in the text. When a Value total column is rendered, the {{Value}} token will be replaced by the actual name of the Value field.
 
-For example, suppose the Values bucket contains "Actual" and "Budget". By specifying ```{{Value}} total``` as the **Value total label**, the captions for the totals would be "Actual total" and "Budget total".
+For example, suppose the Values bucket contains "Actual" and "Budget". By specifying ```{{Value}} total``` as the **Value total label**, the captions for the totals will be "Actual total" and "Budget total".
 
 ![Value total label](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/ColumnTotals_ValueTotalLabels.PNG)
