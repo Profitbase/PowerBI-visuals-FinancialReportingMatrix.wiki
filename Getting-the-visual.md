@@ -1,7 +1,7 @@
-### Option 1: Get the visual from AppSource (v1.0.5)
+### Option 1: Get the visual from AppSource (v3.0.4)
 Install by downloading from [AppSource](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA200000642?tab=Overview), or use Power BI Desktop / Web to get it directly from AppSource. 
 
-### Option 2: Download and install the latest version from Github (v3.0.3)
+### Option 2: Download and install the latest version from Github (v4.0.2)
 
 The most recent version is always available for download from Github long before it's available on AppSource.  
 [You can download the most recent version from here](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/releases).  
