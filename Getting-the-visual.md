@@ -6,7 +6,7 @@ Install by downloading from [AppSource](https://appsource.microsoft.com/en-us/pr
 The most recent version is always available for download from Github long before it's available on AppSource.  
 [You can download the most recent version from here](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/releases).  
 
-Once you have downloaded the .pbix-file to disk, do the following to start using it:  
+Once you have downloaded the .pbiviz-file to disk, do the following to start using it:  
 1) Go into your **Power BI admin portal** and register the visual as an **Organizational visual**.  
 ```
 NOTE!! DO NOT try to import the visual from file to Power BI Desktop or Power BI Service.  
