@@ -1,0 +1,2 @@
+The Financial Reporting Matrix is certified by Microsoft. This means that the visual is tested by Microsoft to verify 
+that it doesn't access external services or resources, and that it follow secure coding patterns and guidelines.
