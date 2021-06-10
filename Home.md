@@ -2,6 +2,7 @@ Welcome to the Financial Reporting Matrix wiki!
 
 ### Table of Contents
 * [Home](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki)
+* [Security](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Security)
 * [Getting started](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started)
   * [Get the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-the-visual)
   * [Use Premium features](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Use-Premium-features)
