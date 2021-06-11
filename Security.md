@@ -30,3 +30,15 @@ The Visual does not use the browser localStorage or Power BI Storage API to stor
 The only way to export data from the Visual is by direct user interaction through the Power BI user interface or using screen capture technology. The Visual itself does not have a data export API or feature of any kind.
  
 
+### 5. Technology and 3rd party libraries  
+This Visual is build using React.js, which is an open-source front-end JavaScript library for building user interfaces or UI components. It is maintained by Facebook and a community of individual developers and companies. In addition to React.js, we also use a few other industry standard open-source libraries for specific features in the app.
+
+#### 3rd party libraries
+* **antd** v4.15.5  
+* **classnames** v2.3.1  
+* **core-js** v3.12.1  
+* **immutable** v4.0.0-rc-12  
+* **lodash.clonedeep** v4.5.0  
+* **moment** v2.29.1  
+* **react** v17.0.2  
+* **react-dom** v17.0.2
