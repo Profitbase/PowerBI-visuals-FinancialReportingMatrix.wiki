@@ -33,7 +33,9 @@ The only way to export data from the Visual is by direct user interaction throug
 ### 5. Technology and 3rd party libraries  
 This Visual is build using React.js, which is an open-source front-end JavaScript library for building user interfaces or UI components. It is maintained by Facebook and a community of individual developers and companies. In addition to React.js, we also use a few other industry standard open-source libraries for specific features in the app.
 
-#### 3rd party libraries
+#### 3rd party libraries used by the Visual  
+The following 3rd party is used by the Visual. We monitor new releases and security vulnerability reports of these libraries, and keep them up to date to ensure our Visual does expose security vulnerabilities.  
+
 * **antd** v4.15.5  
 * **classnames** v2.3.1  
 * **core-js** v3.12.1  
@@ -54,3 +56,6 @@ This Visual is build using React.js, which is an open-source front-end JavaScrip
 * **tweetnacl** v1.0.3  
 * **tweetnacl-util** v 0.15.1  
 * **underscore** v1.13.1  
+
+### Questions?  
+If you have any questions, please contact us at post@profitbase.no, or ask a question in our forum.
