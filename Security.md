@@ -41,4 +41,16 @@ This Visual is build using React.js, which is an open-source front-end JavaScrip
 * **lodash.clonedeep** v4.5.0  
 * **moment** v2.29.1  
 * **react** v17.0.2  
-* **react-dom** v17.0.2
+* **react-dom** v17.0.2  
+* **react-color** v2.19.3  
+* **react-contexify** v5.0.0  
+* **react-error-boundary** v3.1.3  
+* **react-resize-detector** v6.7.1  
+* **react-select** v4.3.1  
+* **react-table** v7.0.4  
+* **slate** v0.47.9  
+* **slate-react** v0.22.10  
+* **styled-components** v5.3.0  
+* **tweetnacl** v1.0.3  
+* **tweetnacl-util** v 0.15.1  
+* **underscore** v1.13.1  
