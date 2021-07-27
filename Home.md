@@ -1,4 +1,4 @@
-Welcome to the Financial Reporting Matrix wiki!  
+## Welcome to the Financial Reporting Matrix wiki!  
 
 ### Table of Contents
 * [Home](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki)
