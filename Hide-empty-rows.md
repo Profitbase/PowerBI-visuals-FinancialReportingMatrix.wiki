@@ -1,4 +1,4 @@
-#Premium feature
+_**#Premium feature**_ 
 
 The primary use case for the **Hide empty rows** feature is when you add custom subtotal rows before or after rows that may be empty in the Power BI data model for different filter contexts. For example, ```Account X``` may be empty for ```Department A```, but not for ```Department B```. You usually don't want to show empty rows, so the default setting for the "Show items with no data" option for a field in the Rows bucket is "false". If you add a custom subtotal row relative to a row that is filtered out, the custom subtotal row will disappear because its anchor row does not exist in the data set coming from Power BI.  
 
