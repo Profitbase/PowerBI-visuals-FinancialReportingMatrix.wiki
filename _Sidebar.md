@@ -29,6 +29,7 @@
   * [Negative values formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Negative-values-formatting)  
   * [Zero values format](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Zero-values-format)
   * [Default formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-formatting) 
+  * [Banded row style](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Banded-row-style)
 * [Custom subtotals - rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows)
 * [Row styles - appearance](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles)
 * [Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)
