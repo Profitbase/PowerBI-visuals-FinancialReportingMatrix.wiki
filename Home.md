@@ -43,6 +43,7 @@ Welcome to the Financial Reporting Matrix wiki!
   * [Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)
   * [Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)
 * [Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)
+* [Ragged hierarchies](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Ragged-hierarchies)
 * [Applied steps](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps)
 * [Calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Calculations)
   * [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)  
