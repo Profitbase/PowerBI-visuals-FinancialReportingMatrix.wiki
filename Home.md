@@ -36,6 +36,7 @@
 * [Custom subtotals - rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows)
 * [Row styles - appearance](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles)
 * [Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)
+* [Hiding columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-column)
 * [Hide empty rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-empty-rows)
 * [Formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Formatting)
   * [Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting)
