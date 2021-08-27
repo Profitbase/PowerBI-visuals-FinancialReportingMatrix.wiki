@@ -6,3 +6,4 @@ To hide columns, perform the following 3 steps:
 1. Enter Edit mode.
 2. Right-click the header of the column that you want to hide (notice a step is added to the **Applied steps** list).
 3. Choose **Hide column**.
+4. Optionally, you can specify a condition using a formula
