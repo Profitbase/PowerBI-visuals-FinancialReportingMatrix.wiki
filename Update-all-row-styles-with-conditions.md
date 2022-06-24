@@ -7,6 +7,7 @@ To customize all row styles, perform the following 4 steps:
 3. Select the style you want to apply
 4. Write the condition to chose which rows you want to apply the style to (optional)
 
+
 ![image](https://user-images.githubusercontent.com/82056309/175512546-25de8e6d-ba4a-4672-b511-bf2417b06a30.png)
 
 
