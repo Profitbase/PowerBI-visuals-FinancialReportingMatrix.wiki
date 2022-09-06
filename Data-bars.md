@@ -2,6 +2,7 @@ In Edit mode; Right click column, and select "Add data bar"
 
 The parent rows Bergen, Oslo and Stavanger compare to each other, as they are on the same level of the hierarchy.
 Child rows compare to other child rows.
+
 ![image](https://user-images.githubusercontent.com/82056309/188615791-b7e92e8d-bd31-440d-96ca-6ebab176797a.png)
 
 
@@ -27,6 +28,7 @@ Similar with **Maximum**.
 **Compare against**: 
 Child Group: Each of the circled child groups contain one Maximum and one Minimum Value to compare against:
 The child group under "Bergen" has one maximum value. The child group under Oslo has a separate maximum value. So the comparison is done within the separate child groups.
+
 ![image](https://user-images.githubusercontent.com/82056309/188615836-3c8ee722-3680-482d-8875-877a4a7073e1.png)
 
 
@@ -46,6 +48,7 @@ The child group under "Bergen" has one maximum value. The child group under Oslo
 You can use that field to specify where you want the data bar to appear.
 
 For instance, you can write "RowLevel()>0" to exclude data bars on the top level (top level is defined as 0):
+
 
 ![image](https://user-images.githubusercontent.com/82056309/188615884-f12cb7af-5b32-4918-b459-cbbf05e95ae1.png)
 
