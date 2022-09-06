@@ -49,6 +49,7 @@
 * [Ragged hierarchies](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Ragged-hierarchies)
 * [Web URL](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Web-URL)
 * [Applied steps](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps)
+* [Data Bars](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-bars)
 * [Calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Calculations)
   * [Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)  
   * [Financial functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Financial-functions)  
