@@ -1,4 +1,4 @@
-### Option 1: Get the visual from AppSource (v3.0.4)
+### Option 1: Get the visual from AppSource
 Install by downloading from [AppSource](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA200000642?tab=Overview), or use Power BI Desktop / Web to get it directly from AppSource. 
 
 ### Option 2: Download and install the latest version (v4.0.2) from Github or [Profitbase](https://www.profitbase.com/powerbi)
