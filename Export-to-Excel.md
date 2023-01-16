@@ -16,11 +16,6 @@ Row hierarchies will be grouped in Excel
 
 ![image](https://user-images.githubusercontent.com/82056309/208894974-aba6d660-7d2c-48ea-9fac-23067f44e89f.png)
 
----
-
-PS: 
-Support for grouped column headers will be added in the next version.
-
 
 ---
 # Requirements:
