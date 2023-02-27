@@ -8,3 +8,4 @@ This section describes how to use the function library in the visual to create f
 * [Logical functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Logical-functions)  
 * [Math functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Math-functions)  
 * [Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)
+* [Table functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Table-functions)
