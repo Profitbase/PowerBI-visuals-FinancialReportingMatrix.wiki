@@ -46,3 +46,14 @@ By changing back to _Default_, it reappears:
 This is made by design, so please chose your layout before you start adding steps.
 If not, you might have to do it twice.
 
+
+
+## Known issue that we are working on improving before final release of v7.1:
+
+When hiding columns in this view, the header does not change size accordingly:
+![image](https://user-images.githubusercontent.com/82056309/226913622-3e594ef4-2cb2-4619-bd79-c4dd5a0bf6ce.png)
+
+![image](https://user-images.githubusercontent.com/82056309/226913733-23bc7aaa-5d3a-4566-94d9-6dc2714be677.png)
+
+
+
