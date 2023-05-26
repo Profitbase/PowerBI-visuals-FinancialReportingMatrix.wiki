@@ -21,6 +21,7 @@
   * [Row expansion - direction](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion-direction)  
   * [Expanded rows - auto styling](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expanded-rows-auto-styling)  
   * [Allow or deny expansion for individual rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Allow-or-deny-expansion-for-individual-rows)
+  * [Expand/Collapse all](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expand-Collapse-all)
 * [Row and Column totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Column-totals)  
   * [Row grand totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-grand-totals)   
   * [Column subtotals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals)
