@@ -31,7 +31,7 @@ If you only add one measure, the view will look the same, both for _Default _and
 
 If you apply steps in one Measure Placement, e.g. add custom rows, or apply conditional formatting. Those steps will only be applied in the Measure Placement they are made in.
 
-If you later decide to change Measure Placement, from _Default _to _Above Columns_, then those steps will no longer be active:
+If you later decide to change Measure Placement, from _Default _to __Above Columns__, then those steps will no longer be active:
 
 In Default Measure Placement, I have added a custom column, as you can see in the applied steps. The column itself i highlighted in Yellow:
 
