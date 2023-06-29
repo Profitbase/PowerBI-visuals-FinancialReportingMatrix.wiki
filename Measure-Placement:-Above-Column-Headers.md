@@ -23,7 +23,7 @@ This setting is found in the Values section of the Format pane:
 ## Important to note!
 
 ### Only one measure:
-If you only add one measure, the view will look the same, both for _Default _and _Above Columns_ because the measure name is not visible then:
+If you only add one measure, the view will look the same, both for _Default_ and _Above Columns_ because the measure name is not visible then:
 
 ![image](https://user-images.githubusercontent.com/82056309/226595339-90bd91b7-4d1b-43c3-aacc-9143f26c4fcb.png)
 
