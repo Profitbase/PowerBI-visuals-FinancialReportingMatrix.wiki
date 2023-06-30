@@ -14,6 +14,7 @@ _(Available from v7.1)_
 
 
 ### In rows:
+_(Available from v7.2)_
 * New view available where measures are listed in the rows:
 
 ![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/fee8345f-6a58-48f4-b0e7-e677e037f7fa)
