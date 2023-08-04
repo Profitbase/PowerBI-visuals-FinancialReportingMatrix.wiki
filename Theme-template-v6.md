@@ -106,8 +106,8 @@ If you import the visual from your Organizational store (not AppSource), you mus
           { "outline": "top bottom"},
           { "outlineThickness": 1 },
           { "outlineColor": { "solid": { "color": "#someColor" } } },
-		  { "marginTop": 0 },
-		  { "marginBottom": 0 }
+          { "marginTop": 0 },
+          { "marginBottom": 0 }
         ],
         "stylesSubtotal": [
           { "bold": true },
