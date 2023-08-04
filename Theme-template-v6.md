@@ -7,8 +7,7 @@ All colors are specified using the hex color format #XXXXXX. For example #000000
 If you import the visual from your Organizational store (not AppSource), you must change the visual id in the visualStyles section below to "financialreportingmatrixD8A502553641450F8EAEB9BA40B2166E_OrgStore"
 
 
-´´´json
-
+```json
 
 {
   "name": "My Theme",
@@ -246,4 +245,5 @@ If you import the visual from your Organizational store (not AppSource), you mus
     }
   }
 }
-´´´
+
+```
