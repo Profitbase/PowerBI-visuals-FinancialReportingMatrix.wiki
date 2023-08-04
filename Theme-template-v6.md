@@ -1,3 +1,15 @@
+The JSON definition below shows all properties of the Financial Reporting Matrix that can be themed, along with all valid values for each property.
+
+A few things to note:
+
+<empty> means empty string "" (two double quotes with no whitespace)
+All colors are specified using the hex color format #XXXXXX. For example #000000 is black. #someColor = use a hex color.
+If you import the visual from your Organizational store (not AppSource), you must change the visual id in the visualStyles section below to "financialreportingmatrixD8A502553641450F8EAEB9BA40B2166E_OrgStore"
+
+
+´´´json
+
+
 {
   "name": "My Theme",
   "dataColors": [
@@ -234,4 +246,4 @@
     }
   }
 }
-
+´´´
