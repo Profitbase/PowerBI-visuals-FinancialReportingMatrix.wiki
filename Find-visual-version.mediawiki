@@ -1,0 +1,2 @@
+In Power Bi desktop you can get this pop-up window to see information about your visual.
+<img width="418" alt="image" src="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/148453680/0578d016-0188-4215-94b9-5222b23ece3c">
