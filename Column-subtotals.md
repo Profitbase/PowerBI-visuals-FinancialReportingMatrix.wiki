@@ -23,7 +23,7 @@ Select if you want to show the total as the last column, or as the first column:
 ![image](https://user-images.githubusercontent.com/82056309/168269801-6efae877-df0c-4eb1-ab2d-a60cd49ac1bc.png)
 
 
-### New in v7.2:
+### Set subtotals per column level (new in v7.2):
 
 From this version, you can chose which levels of your column hierarchy you want to show column subtotals:
 With Year, Quarter Month, the header looks like this without columns subtotals:
