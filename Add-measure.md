@@ -10,3 +10,7 @@ This custom measure, will be repeated under each column header, same as if you p
 Custom measures have the same formatting pane as custom columns:
 
 ![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/db5e3a54-f45b-4386-9a8f-fe1c967cd9af)
+
+When you collapse a column header, the custom measure will be aggregated to the column level:
+![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/80407419-e0b4-42ae-b671-fed0f5bc64c9)
+
