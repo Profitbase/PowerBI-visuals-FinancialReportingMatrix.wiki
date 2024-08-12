@@ -58,4 +58,4 @@ The following 3rd party is used by the Visual. We monitor new releases and secur
 * **underscore** v1.13.1  
 
 ### Questions?  
-If you have any questions, please contact us at post@profitbase.no, or [ask a question in our forum](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/issues).
+If you have any questions, please contact us at pbi.visuals@profitbase.no, or [ask a question in our forum](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/issues).
