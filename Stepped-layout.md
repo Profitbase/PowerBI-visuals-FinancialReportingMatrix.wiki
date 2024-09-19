@@ -1,27 +1,18 @@
-_From version 8.0.0.0._
+_*New in v8.0.0.0_
 
-With this as our configuration of Rows:
+## Turn ON/OFF stepped layout
 
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/10934b48-9336-4569-8b36-c1fd715bbce6)
+Under "Row Expansion" in the formatting pane, there is an option called "Stepped Layout":
 
+![image](https://github.com/user-attachments/assets/12b60062-81e2-42d4-9795-d0965f5b3fc9)
 
-Turn ON/OFF stepped layout:
+When ON, children in the row hierarchy will be expanded in a separate column, instead of being showed below the parent.
 
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/b1a32626-d995-4240-99ba-b61bac568b2e)
+![image](https://github.com/user-attachments/assets/859c8f70-d03a-4947-a918-0450fd048945)
 
-OFF - normal view:
+![image](https://github.com/user-attachments/assets/eb17af53-8fac-441e-949a-c28fffe0080a)
 
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/2d317213-9f6a-4ea1-b366-5cfb36228678)
-
-ON - new view:
-
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/e3435c24-f04a-480d-956d-6dfaa618c796)
-
-
-With Parent Label ON:
-
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/da5020ba-fdce-4716-b30a-b52906e036fc)
-
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/6498a84b-edf8-4d2c-82f9-d839c1df54f3)
-
+## Parent labels
+Turn OFF the "Show parent label" to avoid parent name shown on all rows. Here "Sales" is only visible on the parent row:
+![image](https://github.com/user-attachments/assets/84c41e7c-d02c-47d0-8e0a-65327bf408b3)
 
