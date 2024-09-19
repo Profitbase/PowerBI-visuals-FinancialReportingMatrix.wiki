@@ -17,6 +17,20 @@ Row hierarchies will be grouped in Excel
 ![image](https://user-images.githubusercontent.com/82056309/208894974-aba6d660-7d2c-48ea-9fac-23067f44e89f.png)
 
 
+## New option to hide the download icon:
+
+_Available From version 8.0.x._
+
+New option to hide the download icon:
+
+![image](https://github.com/user-attachments/assets/39a93e93-9024-4a48-a9a3-e1a78f7ee045)
+
+The icon will then only show when you hover over the visual:
+
+![Video uten navn – Laget med Clipchamp (1)](https://github.com/user-attachments/assets/cd547ac7-a071-46a3-a161-2e6ac0186f1c)
+
+
+
 ---
 # Requirements:
 
