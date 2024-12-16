@@ -13,7 +13,7 @@ Returns the format string applied to the row.
 ```Row().style```  
 Returns the styles that are applied to each row. Can be used in formulas or conditional formatting.
 
-Available styles to reference:
+## Available styles to reference:
 * stylesTotal
 * stylesSubtotal
 * stylesKPI
