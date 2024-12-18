@@ -46,6 +46,12 @@ The comment icon will also show a number illustrating how many comments are avai
 ![image](https://github.com/user-attachments/assets/3a17fbe5-c9be-42b7-b00c-b32a75d5a923)
 
 
+All comments can be edited or deleted.
+Each comment will also display how many replies that has been added to the comment:
+
+![image](https://github.com/user-attachments/assets/9fe124ff-fc11-437d-964c-c7d0a0c789bf)
+
+
 
 ***
 
