@@ -57,5 +57,19 @@ This is made by design, so please chose your layout before you start adding step
 If not, you might have to do it twice.
 
 
+***
+
+
+
+_available from v8.1.x_
+
+With the layout "Measures above columns", you are now able to use the function "Add column formula":
+
+![image](https://github.com/user-attachments/assets/6372062a-6833-4b90-bbd5-57d2c2f5d499)
+
+The formula you create in the field will be shown in all columns below the measure.
+
+![image](https://github.com/user-attachments/assets/d9b5b3bd-038e-46d6-af8d-c049890c468e)
+
 
 
