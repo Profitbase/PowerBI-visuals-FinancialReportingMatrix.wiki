@@ -7,3 +7,4 @@ The developers must then find a balance between performance, and the amount of d
 
 The option is found in the format pane, under "Data limit".
 
+![image](https://github.com/user-attachments/assets/8f2c9f6c-924a-4810-9b57-99ea4ade2f2b)
