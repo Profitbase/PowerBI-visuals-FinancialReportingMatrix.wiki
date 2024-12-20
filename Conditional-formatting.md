@@ -1,3 +1,32 @@
+## Improved formatting 
+_available from v8.1_
+
+New conditional formatting pane and options:
+
+You can now name the step, so it's easier to find the correct formatting step, should you want to alter it.
+"Apply to" will show which measure or column this is applied to.
+Column Hierarchy levels will decide where the formatting should be applied: values, totals or both.
+Conditions are more flexible than before. You can also add additional conditions.
+
+Appyly style has been updated.
+
+Selecting "Default" will allow you to chose the normal custom1 to custom 6.
+
+
+![image](https://github.com/user-attachments/assets/04267bf9-1cc2-4435-9b65-70cdf3b1cc2b)
+
+
+By selecting "Custom" you are free to format as you please:
+
+![image](https://github.com/user-attachments/assets/241a426b-263f-4cd9-a849-d6e39904d6d2)
+
+
+
+
+
+***
+
+
 You can apply conditional formatting to Value columns from the data model, subtotal columns, and custom columns by right-clicking their headers and choosing “Add conditional formatting”.
 
 To apply conditional formatting to a column, perform the following 3 steps:
