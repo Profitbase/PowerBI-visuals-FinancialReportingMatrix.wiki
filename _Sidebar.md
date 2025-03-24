@@ -7,6 +7,7 @@
   * [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help)
 * [Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual)
 * [Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)
+* [Commenting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Commenting)
 * [Column styling](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-styling)
   * [Column headers style - general](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-headers-style)
   * [Enable grid lines](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-header-grid-lines)
