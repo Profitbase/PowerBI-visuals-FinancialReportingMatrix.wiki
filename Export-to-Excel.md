@@ -1,5 +1,12 @@
 _Available From version 7.x.x._
 
+Export to excel tutorial video:
+
+[![Watch the video](https://img.youtube.com/vi/45PP28bb3h4/0.jpg)](https://www.youtube.com/watch?v=45PP28bb3h4)
+
+
+
+
 1. Turn ON in the format pane, and select position of the Download button:
 
 ![image](https://user-images.githubusercontent.com/82056309/208895074-172b9a19-4678-4a26-a918-e133a7a99ee9.png)
