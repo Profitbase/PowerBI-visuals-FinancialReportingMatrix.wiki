@@ -1,6 +1,16 @@
 ## Improved formatting 
 _available from v8.1_
 
+Youtube tutorial:
+
+[![Watch the video](https://img.youtube.com/vi/Qxf4rWwtdoE/0.jpg)](https://www.youtube.com/watch?v=Qxf4rWwtdoE)
+
+
+
+
+
+
+
 New conditional formatting pane and options:
 
 You can now name the step, so it's easier to find the correct formatting step, should you want to alter it.
