@@ -17,7 +17,7 @@ Power BI will just pull down the latest version from AppSource and ignore the fi
 
 ***
 
-Steps to add the visual to Power BI:
+## Steps to add the visual to Power BI:
 
 ![image](https://github.com/user-attachments/assets/28a94c80-29c7-4357-9acd-95fa7101678f)
 
