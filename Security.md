@@ -1,8 +1,11 @@
 This Security Statement is aimed at providing you with information about the measures put in place to ensure your data is handled securely by the Financial Reporting Matrix. Financial data is highly sensitive information, and we are committed to protecting your data from any unwanted or unauthorized access.
 
+
 ### 1. Certified by Microsoft
 The Financial Reporting Matrix is certified by Microsoft. This means that the visual is tested by Microsoft to verify 
 that it doesn't access external services or resources, and that it follow secure coding patterns and guidelines.
+
+![Skjermbilde 2025-06-26 092848](https://github.com/user-attachments/assets/aee7767a-4b8f-4ccc-8406-fe6651c4bd67)
 
 ### 2. Hosting model and data  
 The image below describes how the Visual is hosted and isolated in Power BI, and how data is ingested and managed by the Visual.
