@@ -37,6 +37,11 @@ The icon will then only show when you hover over the visual:
 ![Video uten navn – Laget med Clipchamp (1)](https://github.com/user-attachments/assets/cd547ac7-a071-46a3-a161-2e6ac0186f1c)
 
 
+## Change the look of the download icon:
+_Available From version 8.2.x._
+
+![image](https://github.com/user-attachments/assets/bbe64a89-e301-4f8b-a781-6f24db65d2b4)
+
 
 ---
 # Requirements:
