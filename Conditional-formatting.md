@@ -1,3 +1,16 @@
+_available from v8.2.x_
+
+Using Row Options as conditions:
+
+The conditions field has new options where you can chose to apply a formatting to cells based on selected row options:
+
+![image](https://github.com/user-attachments/assets/563d13f5-f6c1-408f-a68e-fa3f116cd00f)
+
+![image](https://github.com/user-attachments/assets/b352ed04-0dc5-41d2-88ff-a41280db441a)
+
+
+
+
 ## Improved formatting 
 _available from v8.1_
 
