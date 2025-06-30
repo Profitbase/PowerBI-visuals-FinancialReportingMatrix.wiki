@@ -40,6 +40,8 @@ The icon will then only show when you hover over the visual:
 ## Change the look of the download icon:
 _Available From version 8.2.x._
 
+Some users reported that the download icon was in conflict with their headers/values depending on there whey placed it. Now you can select the size of the icon, select if you want a border, and transparent background.
+
 ![image](https://github.com/user-attachments/assets/bbe64a89-e301-4f8b-a781-6f24db65d2b4)
 
 
