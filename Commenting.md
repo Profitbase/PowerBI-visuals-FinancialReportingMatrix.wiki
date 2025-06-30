@@ -52,6 +52,29 @@ Each comment will also display how many replies that has been added to the comme
 ![image](https://github.com/user-attachments/assets/9fe124ff-fc11-437d-964c-c7d0a0c789bf)
 
 
+***
+
+## Formatting and export to excel
+_available from v8.2.x_
+
+Our comments now support formatting. There are familiar formatting options available within the comment box. Such as Bold, Italic, Underlined, Font color, Highlight color, and also comment box background color.
+
+The color picker will remember the last selected colors to make it easy to reuse the same colors across comments.
+
+Use cases: 
+1. One color for each department.
+2. One color for each report section (Green - income, Red - Costs)
+3. Criticality (Green - OK, Red - Warning)
+
+![image](https://github.com/user-attachments/assets/18c2c598-4d95-4110-a365-69cad75ec141)
+
+
+Comments will be exported to Excel and added as Notes.
+Comment background color and font highlighting is not exportable. Other formatting is:
+
+![image](https://github.com/user-attachments/assets/516c1895-eda8-4f4f-86b7-be925fb2470e)
+
+
 
 ***
 
