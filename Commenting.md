@@ -1,3 +1,4 @@
+
 _available from v8.1.x_
 
 Turned on in the format pane:
@@ -73,6 +74,14 @@ Comments will be exported to Excel and added as Notes.
 Comment background color and font highlighting is not exportable. Other formatting is:
 
 ![image](https://github.com/user-attachments/assets/516c1895-eda8-4f4f-86b7-be925fb2470e)
+
+
+## Add comments to headers: 
+
+_available from v8.2.x_
+
+![image](https://github.com/user-attachments/assets/1af51379-33e8-47d8-93e5-ce8254ffa674)
+
 
 
 
