@@ -1,6 +1,6 @@
 _available from v8.2.x_
 
-Using Row Options as conditions:
+## Using Row Options as conditions:
 
 The conditions field has new options where you can chose to apply a formatting to cells based on selected row options:
 
