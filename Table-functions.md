@@ -13,6 +13,13 @@ Returns the format string applied to the row.
 ```Row().style```  
 Returns the styles that are applied to each row. Can be used in formulas or conditional formatting.
 
+```RowHeaderParent()```
+
+Returns the name of the parent of each row. To be used in formulas or conditional formatting conditions.
+
+![image](https://github.com/user-attachments/assets/92bdfbd0-9e83-4811-9376-8430eb1970c6)
+
+
 ## Available styles to reference:
 * stylesTotal
 * stylesSubtotal
