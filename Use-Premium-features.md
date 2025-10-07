@@ -21,5 +21,5 @@ Note that if you download the visual directly from [https://profitbase.com/embed
 
 However, due to how Power BI works, if you want to **export** the visual to PowerPoint/PDF, you **have to** download from **AppSource**. In that case, you have no choice but to enter the license key every time you use the visual in a dashboard.
 
-Video showing how to insert license key:
+# Video showing how to insert license key:
 ![](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/blob/master/assets/Insert%20License.gif)
