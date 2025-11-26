@@ -1,3 +1,35 @@
+_available from v8.3.x_
+
+## Apply formatting to column headers:
+
+Add conditional formatting, and select "Apply to" Column headers. Then select the condition, and select the formatting.
+
+<img width="1278" height="703" alt="image" src="https://github.com/user-attachments/assets/9344e6b7-86ff-4e18-a3c7-cd27634944de" />
+
+
+
+## Color scales:
+
+In "Formatting type", select "Color scale" and which type of scale:
+
+Diverging lets you pick two colors, and a number of ranges:
+
+<img width="1272" height="707" alt="image" src="https://github.com/user-attachments/assets/28d438c4-6423-485e-9f19-626cd0e7f0b4" />
+
+
+
+Sequential lets you pick a number of color ranges and a color palette. Then select where the formatting should be applied; Font or Background: 
+
+<img width="1289" height="724" alt="image" src="https://github.com/user-attachments/assets/aca32276-fa4a-41b3-a801-ddab19e775be" />
+
+
+
+
+
+***
+
+
+
 _available from v8.2.x_
 
 ## Using Row Options as conditions:
