@@ -9,3 +9,16 @@ You can **move a step up and down** in the Applied steps list by selecting it an
 You can **delete** a step by selecting or hovering the step, and then press the X next to it.
 
 To **edit** an existing step, simply select it in the Applied steps list.
+
+
+***
+### Rename steps:
+_New from v8.3_
+
+<img width="305" height="223" alt="image" src="https://github.com/user-attachments/assets/a0352951-5dc1-4749-8f23-873debbe6b71" />
+
+<img width="1303" height="310" alt="image" src="https://github.com/user-attachments/assets/eff01786-0dfd-4564-9fbc-fba46417bf00" />
+
+
+
+
