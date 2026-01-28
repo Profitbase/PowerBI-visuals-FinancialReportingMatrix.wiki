@@ -1,6 +1,9 @@
 ```ColumnHeader()```  
 Returns the caption of the column.
 
+```ColumnHeaderParent()```  
+Returns the Parent caption of the column.
+
 ```RowHeader()```  
 Returns the caption / text of the row. Can be used in an IF statement, or a Conditional field.
 
