@@ -4,6 +4,9 @@ Returns the caption of the column.
 ```ColumnHeaderParent()```  
 Returns the Parent caption of the column.
 
+<img width="975" height="99" alt="image" src="https://github.com/user-attachments/assets/c26b2e7b-5c85-4618-9acf-1e5f72a16881" />
+
+
 ```RowHeader()```  
 Returns the caption / text of the row. Can be used in an IF statement, or a Conditional field.
 
