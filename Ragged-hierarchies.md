@@ -4,10 +4,37 @@ A ragged hierarchy is hierarchy with an uneven number of levels. This however, n
 
 If you have a ragged hierarchy, you can enable the appropriate option (based on which padding technique you are using) to automatically hide intermediate (padded) levels from the user. For example, if the user expands the root level and level 1-3 are padded, we will automatically expand to level 4 and hide the intermediate levels. 
 
-![ragged hierarchy](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/Ragged_hierarchy.PNG)  
+<img width="307" height="457" alt="image" src="https://github.com/user-attachments/assets/1db1854d-487a-4825-b55c-1f7053be2472" />
 
 #### Hide children matching parent names  
 Enable this option if the intermediate columns are padded by copying the values in parent columns to children columns.  
 
 #### Hide blank  
 Enable this option if intermediate columns are padded with blank values.
+
+### Column Ragged Hierarchies
+_Available from version 9.0.0.0._
+
+#### Hide column children matching parents
+Use this setting when child nodes repeat the values of their parent nodes.
+
+Example scenario:
+| Continent | Country | State | 
+| :--- | :--- | :--- | 
+| North America | Bermuda | **Bermuda** | 
+| North America | USA | New York |
+| North America | USA | Texas |
+
+In this scenario, when "Hide column children matching parents" is enabled, the expansion symbol will not appear for Bermuda.
+
+#### Hide column blank
+Enable this option if intermediate column levels are padded with blank values. 
+
+Example scenario:
+| Continent | Country | State | 
+| :--- | :--- | :--- |
+| North America | Bermuda |  |
+| North America | USA | New York |
+| North America | USA | Texas |
+
+In this scenario, when "Hide column blank" is enabled, the expansion symbol will not appear for Bermuda.
