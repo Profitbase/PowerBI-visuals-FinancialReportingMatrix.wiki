@@ -4,7 +4,7 @@ You can specify how cells with the value **0** is displayed. The default is dash
 
 ### Format zeroes
 
-_Available from from v9.0.0_
+_Available from from v9.0.0.0_
 
 When the Zero values dropdown is set to Display zero, a secondary option called Format zeroes becomes available.
 By toggling Format zeroes to On, the visual will apply the decimal formatting of the measure to the zero value. For example, if your measure is formatted to show two decimal places, the visual will display 0.00 instead of a plain 0.
