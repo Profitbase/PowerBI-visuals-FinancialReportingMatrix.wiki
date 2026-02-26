@@ -101,3 +101,39 @@ To apply conditional formatting to a column, perform the following 3 steps:
 **Step 3**
 
 ![Set the condition and style](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/ConditionalFormatting3.png)
+
+## Conditional Formatting using column index
+You can now apply formatting to a column based on its position (column index) rather than its name or data binding. This ensures your column formatting remains intact even if the column's name or underlying data changes over time.
+
+To apply formatting based on the column index, follow these steps:
+
+1. Ensure you are in Edit mode.
+
+2. Right-click the column header and choose **Add conditional formatting**. *(Note: Do not use "Add column conditional formatting", as the index option is only valid for standard conditional formatting).*
+
+3. In the formatting pane under the **Conditions** section, select **Column Index** from the dropdown.
+
+4. Once **Column Index** is selected, the visual will temporarily display zero-based index numbers (0, 1, 2, 3...) above the columns to help you easily identify the correct position.
+
+5. Indicate your condition range (e.g., greater than, equals) using the provided index numbers.
+
+6. Choose your formatting style and click **Apply**. The formatting will only be applied to columns that match your index criteria for the selected measure.
+
+In the example below, we apply custom1 style to the first quarter in the current context:
+
+<img width="1253" height="681" alt="image" src="https://github.com/user-attachments/assets/b6f26245-05c1-420d-8949-11c69096f9ce" />
+
+If the end user filters the report page to only show Q3 and Q4, the style will be applied to Q3, as it has column index 0:
+
+<img width="878" height="517" alt="image" src="https://github.com/user-attachments/assets/b859e9ae-0c4d-4411-8eff-8dc3e8fed10e" />
+
+### How Indexing Works (Rules & Scenarios)
+
+The column index feature follows strict rules to ensure consistent layout formatting:
+
+* **Lowest level formatting:** The system assigns a zero-based index (starts at 0) to each visible column on the lowest level, counting from left to right, linked to the selected measure.
+* **Custom columns are excluded:** Any custom columns you have added are skipped and not included in the indexation count.
+* **Hidden columns are included:** If there are hidden columns in your dataset, the system still counts them in the background calculation to maintain stable indexing.
+* **Collapsed column groups:** If you use column expansion and a group is collapsed, the system still calculates the index of the collapsed columns. However, it will only visually show the user the indexes for the columns that remain visible.
+* **Column hierarchy levels (Totals):** When configuring the formatting, pay attention to the **Column hierarchy levels** setting. Even though a Total column gets an index number (shown in the UI), the formatting will only apply if the hierarchy level is set to include Totals (e.g., **Values and Totals** vs just **Values**).
+* **Measures above columns Layout:** If your visual is configured with "Measures above columns", the system calculates the measure index based on the default positioning, but the visual will display the column index number next to the lowest level value instead of above the header.
