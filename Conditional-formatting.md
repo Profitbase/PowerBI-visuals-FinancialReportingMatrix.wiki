@@ -103,6 +103,8 @@ To apply conditional formatting to a column, perform the following 3 steps:
 ![Set the condition and style](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/ConditionalFormatting3.png)
 
 ## Conditional Formatting using column index
+_Available from version 9.0.0.0_
+
 You can now apply formatting to a column based on its position (column index) rather than its name or data binding. This ensures your column formatting remains intact even if the column's name or underlying data changes over time.
 
 To apply formatting based on the column index, follow these steps:
