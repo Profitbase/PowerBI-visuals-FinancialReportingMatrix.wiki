@@ -88,7 +88,6 @@ _available from v8.2.x_
 ***
 
 * Comments are stored inside the visual, and not written to any data source. They are not re-usable across other visuals. 
-* Comments are currently not part of the Excel export (as of v8.1.0.0)
 * Comments can only be added in Power BI Desktop and Power BI Service when editing the report, as the comments needs to be saved as part of the reports.
 
 
