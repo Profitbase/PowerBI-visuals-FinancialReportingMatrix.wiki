@@ -1,5 +1,8 @@
 ## Welcome to the Financial Reporting Matrix wiki!  
 
+> [!TIP]
+> **Have a question or need help?** Please check our [**Frequently Asked Questions (FAQ)**](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608) first! Many common issues and questions are answered there.
+
 ### Table of Contents
 * [Home](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki)
 * [Security](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Security)
