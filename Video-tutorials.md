@@ -10,7 +10,7 @@
 
 ▶️ [Watch on YouTube](https://www.youtube.com/watch?v=Qxf4rWwtdoE)
 
-[![Watch the video](https://img.youtube.com/vi/Z_RPrjEktcM/hqdefault.jpg)](https://www.youtube.com/watch?v=Z_RPrjEktcM)
+[![Watch the video](https://img.youtube.com/vi/Z_RPrjEktcM/0.jpg)](https://www.youtube.com/watch?v=Z_RPrjEktcM)
 
 ▶️ [Watch on YouTube](https://www.youtube.com/watch?v=Z_RPrjEktcM)
 
