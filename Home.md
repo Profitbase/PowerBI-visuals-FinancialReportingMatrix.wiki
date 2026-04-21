@@ -2,8 +2,10 @@
 
 The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for building P&Ls, balance sheets, variance reports, and other finance-ready matrix reports — with custom columns, custom subtotals, conditional formatting, and theming.
 
+
 > [!TIP]
-> Use **Ctrl + F** (Windows) or **⌘ + F** (Mac) to search this page.
+> Use **Ctrl + F** (Windows) or **⌘ + F** (Mac) to search this page.  
+> Didn't find what you're looking for? Check the [FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608), or visit [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help).
 
 ---
 
@@ -149,5 +151,4 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 
 ---
 
-> [!NOTE]
-> Didn't find what you're looking for? Check the [FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608), or visit [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help).
+
