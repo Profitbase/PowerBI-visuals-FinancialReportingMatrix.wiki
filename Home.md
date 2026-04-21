@@ -11,12 +11,24 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 
 ### 📌 Pinned
 
-|   |   |
-|---|---|
-| **[Getting started](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started)** | Install the visual and bind your first dataset. |
-| **[Video tutorials](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Video-tutorials)** | Short YouTube walkthroughs. |
-| **[FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608)** | Answers to the most common questions. |
-| **[Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help)** | Contact support or open a discussion. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started">Getting started</a></b></td>
+    <td>Install the visual and bind your first dataset.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Video-tutorials">Video tutorials</a></b></td>
+    <td>Short YouTube walkthroughs.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608">FAQ</a></b></td>
+    <td>Answers to the most common questions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help">Get help</a></b></td>
+    <td>Contact support or open a discussion.</td>
+  </tr>
+</table>
 
 ---
 
@@ -24,130 +36,391 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 
 ### 🏁 Getting started
 
-|   |   |
-|---|---|
-| **[Getting started](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started)** | Install the visual and bind your first dataset. |
-| **[Get the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-the-visual)** | Install from AppSource or the Partner Center. |
-| **[Use Premium features](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Use-Premium-features)** | Activate and manage Premium / paid features. |
-| **[Video tutorials](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Video-tutorials)** | Short YouTube walkthroughs. |
-| **[Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help)** | How to contact support and open discussions. |
-| **[Add as Organizational Visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-visuals-as-Organizational-visuals)** | Deploy the visual across your Power BI tenant. |
-| **[Find visual version](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Find-visual-version)** | Check which version of the visual you're running. |
-| **[Testing beta versions in Developer Mode](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Testing-beta-versions-in-Developer-Mode)** | Try pre-release builds before they ship. |
-| **[Data limit](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-limit)** | Row count and dataset size limits. |
-| **[Security](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Security)** | How the visual handles data and privacy. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-started">Getting started</a></b></td>
+    <td>Install the visual and bind your first dataset.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Getting-the-visual">Get the visual</a></b></td>
+    <td>Install from AppSource or the Partner Center.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Use-Premium-features">Use Premium features</a></b></td>
+    <td>Activate and manage Premium / paid features.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Video-tutorials">Video tutorials</a></b></td>
+    <td>Short YouTube walkthroughs.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help">Get help</a></b></td>
+    <td>How to contact support and open discussions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-visuals-as-Organizational-visuals">Add as Organizational Visual</a></b></td>
+    <td>Deploy the visual across your Power BI tenant.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Find-visual-version">Find visual version</a></b></td>
+    <td>Check which version of the visual you're running.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Testing-beta-versions-in-Developer-Mode">Testing beta versions in Developer Mode</a></b></td>
+    <td>Try pre-release builds before they ship.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-limit">Data limit</a></b></td>
+    <td>Row count and dataset size limits.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Security">Security</a></b></td>
+    <td>How the visual handles data and privacy.</td>
+  </tr>
+</table>
 
 ### 🗃️ Data & structure
 
-|   |   |
-|---|---|
-| **[Adding data to the visual](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual)** | Bind rows, columns, and values to your fields. |
-| **[Measure placement](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Measure-Placement)** | Control where measures appear in the matrix. |
-| **[Treat columns as measures](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Treat-columns-as-measures)** | Use a data column as if it were a measure. |
-| **[Ragged hierarchies](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Ragged-hierarchies)** | Handle unbalanced hierarchies with missing levels. |
-| **[Drill down](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Drill-Down)** | Enable and configure drill-down behavior. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Adding-data-to-the-visual">Adding data to the visual</a></b></td>
+    <td>Bind rows, columns, and values to your fields.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Measure-Placement">Measure placement</a></b></td>
+    <td>Control where measures appear in the matrix.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Treat-columns-as-measures">Treat columns as measures</a></b></td>
+    <td>Use a data column as if it were a measure.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Ragged-hierarchies">Ragged hierarchies</a></b></td>
+    <td>Handle unbalanced hierarchies with missing levels.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Drill-Down">Drill down</a></b></td>
+    <td>Enable and configure drill-down behavior.</td>
+  </tr>
+</table>
 
 ### 📑 Rows
 
-|   |   |
-|---|---|
-| **[Row expansion (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion)** | How row expand and collapse works. |
-| **[Default expand rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-expand-rows)** | Set which rows are expanded when the report loads. |
-| **[Expansion indent size](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion-indent-size)** | Control indent width per expansion level. |
-| **[Show / hide expansion icons](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Show---hide-expansion-icons)** | Toggle the +/− icons on expandable rows. |
-| **[Row expansion direction](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion-direction)** | Expand rows downward or upward. |
-| **[Expanded rows auto styling](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expanded-rows-auto-styling)** | Automatically style child rows when expanded. |
-| **[Allow or deny expansion per row](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Allow-or-deny-expansion-for-individual-rows)** | Lock specific rows from expanding. |
-| **[Expand / Collapse all](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expand-Collapse-all)** | Add a toolbar button to expand or collapse everything. |
-| **[Stepped layout](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Stepped-layout)** | Indented hierarchy display, similar to Excel. |
-| **[Row grand totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-grand-totals)** | Show and style grand total rows. |
-| **[Custom subtotals (rows)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows)** | Define subtotals that aren't based on the hierarchy. |
-| **[Customize row styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles)** | Per-row fonts, colors, borders, and backgrounds. |
-| **[Update all row styles, with or without conditions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-all-row-styles,--with-or-without-conditions)** | Bulk apply styles, optionally filtered by rule. |
-| **[Update multiple rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-multiple-rows)** | Bulk edit properties across several rows at once. |
-| **[Row Options](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Options)** | Per-row configuration panel. |
-| **[Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)** | Hide individual rows from display. |
-| **[Hide Row and Hide Row Hierarchy](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-Row-and-Hide-Row-Hierarchy)** | Hide a single row or an entire sub-tree. |
-| **[Hide empty rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-empty-rows)** | Automatically hide rows where all values are empty or zero. |
-| **[Add custom indent](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-indent)** | Manually add extra indentation to specific rows. |
-| **[Sorting rows / columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Sorting-rows-columns)** | Control default and interactive sort behavior. |
-| **[Banded row style](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Banded-row-style)** | Alternate row background colors for readability. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion">Row expansion (overview)</a></b></td>
+    <td>How row expand and collapse works.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-expand-rows">Default expand rows</a></b></td>
+    <td>Set which rows are expanded when the report loads.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion-indent-size">Expansion indent size</a></b></td>
+    <td>Control indent width per expansion level.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Show---hide-expansion-icons">Show / hide expansion icons</a></b></td>
+    <td>Toggle the +/− icons on expandable rows.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-expansion-direction">Row expansion direction</a></b></td>
+    <td>Expand rows downward or upward.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expanded-rows-auto-styling">Expanded rows auto styling</a></b></td>
+    <td>Automatically style child rows when expanded.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Allow-or-deny-expansion-for-individual-rows">Allow or deny expansion per row</a></b></td>
+    <td>Lock specific rows from expanding.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Expand-Collapse-all">Expand / Collapse all</a></b></td>
+    <td>Add a toolbar button to expand or collapse everything.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Stepped-layout">Stepped layout</a></b></td>
+    <td>Indented hierarchy display, similar to Excel.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-grand-totals">Row grand totals</a></b></td>
+    <td>Show and style grand total rows.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows">Custom subtotals (rows)</a></b></td>
+    <td>Define subtotals that aren't based on the hierarchy.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles">Customize row styles</a></b></td>
+    <td>Per-row fonts, colors, borders, and backgrounds.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-all-row-styles,--with-or-without-conditions">Update all row styles, with or without conditions</a></b></td>
+    <td>Bulk apply styles, optionally filtered by rule.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-multiple-rows">Update multiple rows</a></b></td>
+    <td>Bulk edit properties across several rows at once.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Options">Row Options</a></b></td>
+    <td>Per-row configuration panel.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows">Hiding rows</a></b></td>
+    <td>Hide individual rows from display.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-Row-and-Hide-Row-Hierarchy">Hide Row and Hide Row Hierarchy</a></b></td>
+    <td>Hide a single row or an entire sub-tree.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-empty-rows">Hide empty rows</a></b></td>
+    <td>Automatically hide rows where all values are empty or zero.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-indent">Add custom indent</a></b></td>
+    <td>Manually add extra indentation to specific rows.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Sorting-rows-columns">Sorting rows / columns</a></b></td>
+    <td>Control default and interactive sort behavior.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Banded-row-style">Banded row style</a></b></td>
+    <td>Alternate row background colors for readability.</td>
+  </tr>
+</table>
 
 ### 📐 Columns
 
-|   |   |
-|---|---|
-| **[Column styling (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-styling)** | Overall approach to styling columns. |
-| **[Column headers style](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-headers-style)** | Style the column header row. |
-| **[Column header grid lines](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-header-grid-lines)** | Toggle grid lines in the header row. |
-| **[Individual column styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Individual-column-styles)** | Per-column fonts, colors, and alignment. |
-| **[Column expansion (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-expansion)** | How column hierarchies expand. |
-| **[Enable column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Enable-column-expansion)** | Turn on the column expand / collapse feature. |
-| **[Default column expansion](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-column-expansion)** | Set which columns are expanded by default. |
-| **[Column subtotals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals)** | Show subtotals for column groups. |
-| **[Row & Column totals](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Column-totals)** | Configure grand totals and the total aggregation type. |
-| **[Custom columns (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns)** | Introduction to custom calculated columns. |
-| **[Add custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns)** | Create a new calculated column with a formula. |
-| **[Styling custom columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns)** | Appearance options specific to custom columns. |
-| **[Hide column](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-column)** | Hide a specific column from display. |
-| **[Hide Empty Columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-Empty-Columns)** | Automatically hide columns with no values. |
-| **[Overriding column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations)** | Replace the default aggregation for a column. |
-| **[Pin columns](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Pin-columns)** | Freeze columns so they stay visible while scrolling. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-styling">Column styling (overview)</a></b></td>
+    <td>Overall approach to styling columns.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-headers-style">Column headers style</a></b></td>
+    <td>Style the column header row.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-header-grid-lines">Column header grid lines</a></b></td>
+    <td>Toggle grid lines in the header row.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Individual-column-styles">Individual column styles</a></b></td>
+    <td>Per-column fonts, colors, and alignment.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-expansion">Column expansion (overview)</a></b></td>
+    <td>How column hierarchies expand.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Enable-column-expansion">Enable column expansion</a></b></td>
+    <td>Turn on the column expand / collapse feature.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-column-expansion">Default column expansion</a></b></td>
+    <td>Set which columns are expanded by default.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Column-subtotals">Column subtotals</a></b></td>
+    <td>Show subtotals for column groups.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Column-totals">Row & Column totals</a></b></td>
+    <td>Configure grand totals and the total aggregation type.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-columns">Custom columns (overview)</a></b></td>
+    <td>Introduction to custom calculated columns.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-custom-columns">Add custom columns</a></b></td>
+    <td>Create a new calculated column with a formula.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Styling-custom-columns">Styling custom columns</a></b></td>
+    <td>Appearance options specific to custom columns.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-column">Hide column</a></b></td>
+    <td>Hide a specific column from display.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-Empty-Columns">Hide Empty Columns</a></b></td>
+    <td>Automatically hide columns with no values.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Overriding-column-calculations">Overriding column calculations</a></b></td>
+    <td>Replace the default aggregation for a column.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Pin-columns">Pin columns</a></b></td>
+    <td>Freeze columns so they stay visible while scrolling.</td>
+  </tr>
+</table>
 
 ### 🔢 Values & formatting
 
-|   |   |
-|---|---|
-| **[Values options (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Values-options)** | Numeric display options for cell values. |
-| **[Scale units](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Scale-units)** | Divide numbers by thousands, millions, etc. |
-| **[Negative values formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Negative-values-formatting)** | Display negatives in red, in parentheses, or with a prefix. |
-| **[Zero values format](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Zero-values-format)** | Display zeros as blank, a dash, or another value. |
-| **[Default formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-formatting)** | Default number format applied across the visual. |
-| **[Thousand and decimal separators](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Thousand-and-Decimal-Separators)** | Configure separators used in numbers. |
-| **[Formatting (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Formatting)** | Overview of formatting options. |
-| **[Conditional formatting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting)** | Apply formatting rules based on cell values. |
-| **[Cell formatting using Format function](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Cell-formatting-using-Format-function)** | Apply format strings to individual cells. |
-| **[Invert sign factor](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Invert-sign-factor)** | Flip the sign of specific rows (e.g. income-statement credits). |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Values-options">Values options (overview)</a></b></td>
+    <td>Numeric display options for cell values.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Scale-units">Scale units</a></b></td>
+    <td>Divide numbers by thousands, millions, etc.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Negative-values-formatting">Negative values formatting</a></b></td>
+    <td>Display negatives in red, in parentheses, or with a prefix.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Zero-values-format">Zero values format</a></b></td>
+    <td>Display zeros as blank, a dash, or another value.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Default-formatting">Default formatting</a></b></td>
+    <td>Default number format applied across the visual.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Thousand-and-Decimal-Separators">Thousand and decimal separators</a></b></td>
+    <td>Configure separators used in numbers.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Formatting">Formatting (overview)</a></b></td>
+    <td>Overview of formatting options.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Conditional-formatting">Conditional formatting</a></b></td>
+    <td>Apply formatting rules based on cell values.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Cell-formatting-using-Format-function">Cell formatting using Format function</a></b></td>
+    <td>Apply format strings to individual cells.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Invert-sign-factor">Invert sign factor</a></b></td>
+    <td>Flip the sign of specific rows (e.g. income-statement credits).</td>
+  </tr>
+</table>
 
 ### 🧮 Calculations & functions
 
-|   |   |
-|---|---|
-| **[Calculations (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Calculations)** | How the formula engine works. |
-| **[Using functions in column calculations](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations)** | Call functions inside custom column formulas. |
-| **[Most used functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Most-used-functions)** | Quick reference to the most common functions. |
-| **[Financial functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Financial-functions)** | Finance-specific functions such as NPV and IRR. |
-| **[Date functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Date-functions)** | Date and time functions. |
-| **[Logical functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Logical-functions)** | IF, AND, OR, and related logic. |
-| **[Math functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Math-functions)** | Arithmetic and numeric functions. |
-| **[Text functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions)** | String manipulation functions. |
-| **[Table functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Table-functions)** | Functions that operate over tables and rows. |
-| **[Statistical functions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Statistical-functions)** | Aggregations and statistical functions. |
-| **[Operators](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Operators)** | Arithmetic, comparison, and text operators. |
-| **[Keywords](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Keywords)** | Reserved keywords available in formulas. |
-| **[Offset](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Offset)** | Reference other rows, columns, or prior periods. |
-| **[Custom measures (Add measure)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-measure)** | Define reusable measures inside the visual. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Calculations">Calculations (overview)</a></b></td>
+    <td>How the formula engine works.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Using-functions-in-column-calculations">Using functions in column calculations</a></b></td>
+    <td>Call functions inside custom column formulas.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Most-used-functions">Most used functions</a></b></td>
+    <td>Quick reference to the most common functions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Financial-functions">Financial functions</a></b></td>
+    <td>Finance-specific functions such as NPV and IRR.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Date-functions">Date functions</a></b></td>
+    <td>Date and time functions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Logical-functions">Logical functions</a></b></td>
+    <td>IF, AND, OR, and related logic.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Math-functions">Math functions</a></b></td>
+    <td>Arithmetic and numeric functions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Text-functions">Text functions</a></b></td>
+    <td>String manipulation functions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Table-functions">Table functions</a></b></td>
+    <td>Functions that operate over tables and rows.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Statistical-functions">Statistical functions</a></b></td>
+    <td>Aggregations and statistical functions.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Operators">Operators</a></b></td>
+    <td>Arithmetic, comparison, and text operators.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Keywords">Keywords</a></b></td>
+    <td>Reserved keywords available in formulas.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Offset">Offset</a></b></td>
+    <td>Reference other rows, columns, or prior periods.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Add-measure">Custom measures (Add measure)</a></b></td>
+    <td>Define reusable measures inside the visual.</td>
+  </tr>
+</table>
 
 ### ⚙️ Features
 
-|   |   |
-|---|---|
-| **[Commenting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Commenting)** | Add comments to cells. |
-| **[Data bars](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-bars)** | Show inline bar visualizations inside cells. |
-| **[Export to Excel](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Export-to-Excel)** | Export the matrix contents to Excel. |
-| **[Web URL](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Web-URL)** | Turn cell contents into clickable links. |
-| **[Applied steps](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps)** | Track and replay configuration changes. |
-| **[Copy cell value](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Copy-cell-value)** | Copy a single cell's value to the clipboard. |
-| **[Tooltip](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Tooltip)** | Configure hover tooltips. |
-| **[Title](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title)** | Configure the visual's title bar. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Commenting">Commenting</a></b></td>
+    <td>Add comments to cells.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-bars">Data bars</a></b></td>
+    <td>Show inline bar visualizations inside cells.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Export-to-Excel">Export to Excel</a></b></td>
+    <td>Export the matrix contents to Excel.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Web-URL">Web URL</a></b></td>
+    <td>Turn cell contents into clickable links.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps">Applied steps</a></b></td>
+    <td>Track and replay configuration changes.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Copy-cell-value">Copy cell value</a></b></td>
+    <td>Copy a single cell's value to the clipboard.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Tooltip">Tooltip</a></b></td>
+    <td>Configure hover tooltips.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Title">Title</a></b></td>
+    <td>Configure the visual's title bar.</td>
+  </tr>
+</table>
 
 ### 🎨 Theming
 
-|   |   |
-|---|---|
-| **[Theming (overview)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming)** | How themes work in the visual. |
-| **[Theme template v3](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3)** | Theme JSON template, version 3 format. |
-| **[Theme template v6](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v6)** | Theme JSON template, version 6 format. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming">Theming (overview)</a></b></td>
+    <td>How themes work in the visual.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3">Theme template v3</a></b></td>
+    <td>Theme JSON template, version 3 format.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v6">Theme template v6</a></b></td>
+    <td>Theme JSON template, version 6 format.</td>
+  </tr>
+</table>
 
 ---
 
