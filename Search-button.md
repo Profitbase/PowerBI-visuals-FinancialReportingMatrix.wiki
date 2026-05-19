@@ -18,6 +18,6 @@ Type any text or number into the field and press **Apply** to execute the search
 
 ![Search results in the matrix](https://github.com/user-attachments/assets/f4950c4d-2990-4b72-9064-9e6f4376204b)
 
-To clear an active search and return to the full table, click **Reset to default**.
+To clear an active search and return to the full table, click **Reset search**.
 
 ![Reset to default](https://github.com/user-attachments/assets/f0467fdb-fc84-40cc-8ca4-043f02c0d04d)
