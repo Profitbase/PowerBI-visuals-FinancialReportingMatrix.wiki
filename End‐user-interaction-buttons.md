@@ -11,6 +11,7 @@ Financial Reporting Matrix includes a set of buttons that report consumers can i
 ---
 
 ## Group button
+_Available from version 9.1.x.x_
 
 When **Group button** is enabled, all toolbar buttons are collected into a single grouped control. The icon position, size, and style set under **Group button** apply to all buttons in the group.
 
