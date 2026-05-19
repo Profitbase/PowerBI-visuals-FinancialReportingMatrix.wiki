@@ -4,7 +4,7 @@ Financial Reporting Matrix includes a set of buttons that report consumers can i
 |---|---|
 | [**Commenting**](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Commenting) | Add and view text comments attached to rows or cells |
 | [**Export to Excel**](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Export-to-Excel) | Download the matrix data as an Excel file with all formatting applied |
-| [**Search**](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Search-button) | Search for rows by keyword across all hierarchy levels |
+| [**Search** (*from v9.1*)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Search-button) | Search for rows by keyword across all hierarchy levels |
 | [**Sorting**](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Sorting-rows-columns) | Sort rows or columns directly from the visual |
 
 
