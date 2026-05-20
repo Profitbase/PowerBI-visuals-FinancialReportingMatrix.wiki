@@ -83,6 +83,17 @@ _available from v8.2.x_
 ![image](https://github.com/user-attachments/assets/1af51379-33e8-47d8-93e5-ce8254ffa674)
 
 
+## Show comments outside of current context
+
+_Available from v9.1.x_
+
+In scenarios where there are comments outside of the current context, they will not be displayed by default.
+
+![No comments here yet](https://github.com/user-attachments/assets/d6a1c16b-ec42-4a06-b608-91ba1d45bd77)
+
+If you want to see all comments added, including those outside the current context, flip the toggle at the top of the comment section.
+
+![All comments](https://github.com/user-attachments/assets/ceabbef8-2ef2-41cc-b0a8-12295f43f053)
 
 
 ***
