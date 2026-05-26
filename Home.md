@@ -35,7 +35,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 
 ### Categories
 
-### 🏁 Getting started
+### ![](https://img.shields.io/badge/-_-0E2A47?style=flat-square) &nbsp;Getting started
 
 <table>
   <tr>
@@ -80,7 +80,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 🗃️ Data & structure
+### ![](https://img.shields.io/badge/-_-1B5E91?style=flat-square) &nbsp;Data & structure
 
 <table>
   <tr>
@@ -105,7 +105,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 📑 Rows
+### ![](https://img.shields.io/badge/-_-2E8BAE?style=flat-square) &nbsp;Rows
 
 <table>
   <tr>
@@ -194,7 +194,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 📐 Columns
+### ![](https://img.shields.io/badge/-_-43B0C0?style=flat-square) &nbsp;Columns
 
 <table>
   <tr>
@@ -263,7 +263,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 🔢 Values & formatting
+### ![](https://img.shields.io/badge/-_-7AB648?style=flat-square) &nbsp;Values & formatting
 
 <table>
   <tr>
@@ -308,7 +308,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 🧮 Calculations & functions
+### ![](https://img.shields.io/badge/-_-E8A33D?style=flat-square) &nbsp;Calculations & functions
 
 <table>
   <tr>
@@ -369,7 +369,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### ⚙️ Features
+### ![](https://img.shields.io/badge/-_-D9633B?style=flat-square) &nbsp;Features
 
 <table>
   <tr>
@@ -406,7 +406,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
   </tr>
 </table>
 
-### 🎨 Theming
+### ![](https://img.shields.io/badge/-_-8A4FA0?style=flat-square) &nbsp;Theming
 
 <table>
   <tr>
@@ -424,5 +424,3 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 </table>
 
 ---
-
-
