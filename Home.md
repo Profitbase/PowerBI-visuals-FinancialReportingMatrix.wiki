@@ -5,7 +5,7 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
 
 > [!TIP]
 > Use **Ctrl + F** (Windows) or **⌘ + F** (Mac) to search this page.  
-> Didn't find what you're looking for? Check the [FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/discussions/608), or visit [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help).  
+> Didn't find what you're looking for? Check the [FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Frequently-Asked-Questions-(FAQ)), or visit [Get help](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Get-help).  
 > Write your questions to our [AI chatbot](https://docs.profitbase.com/articles/PowerBI/financial-reporting-matrix/ask-ai.html)
 
 ---
