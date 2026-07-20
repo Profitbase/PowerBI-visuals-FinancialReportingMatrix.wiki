@@ -130,7 +130,5 @@
 <summary>&nbsp;<img src="https://img.shields.io/badge/-_-8A4FA0?style=flat-square" alt="" />&nbsp; <b>Theming</b></summary>
 
 - [Theming](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theming)
-- [Theme template v3](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v3)
-- [Theme template v6](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Theme-template-v6)
 
 </details>
