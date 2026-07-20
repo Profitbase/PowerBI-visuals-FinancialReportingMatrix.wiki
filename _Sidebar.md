@@ -13,6 +13,7 @@
 - [Testing beta versions](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Testing-beta-versions-in-Developer-Mode)
 - [Data limit](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Data-limit)
 - [Security](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Security)
+- [FAQ](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Frequently-Asked-Questions-(FAQ))
 
 </details>
 
