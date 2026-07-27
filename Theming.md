@@ -6,6 +6,7 @@ A few things to note:
 * All colors are specified using the hex color format #XXXXXX. For example #000000 is black.
 * If you import the visual from your Organizational store (not AppSource), you must change the visual id in the visualStyles section below to "financialreportingmatrixD8A502553641450F8EAEB9BA40B2166E_OrgStore"
 
+[![Download Theme JSON](https://img.shields.io/badge/Download-Theme%20JSON-blue?style=for-the-badge&logo=json)](https://raw.githubusercontent.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/master/demo/JSON/Theme%20file%20JSON%20demo.json)
 
 ```json
 
