@@ -100,7 +100,7 @@ To apply conditional formatting to a column, perform the following 3 steps:
 
 **Step 3**
 
-![Set the condition and style](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/ConditionalFormatting3.png)
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e423b4e3-4bab-49a6-9540-2ddd91f8ba6a" />
 
 ## Conditional Formatting using column index
 _Available from version 9.0.0.0_
