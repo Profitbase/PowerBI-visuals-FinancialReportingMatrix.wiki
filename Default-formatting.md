@@ -4,4 +4,4 @@ You can choose from some predefined format strings or specify a (valid) custom f
 
 Format strings in Power BI: https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-custom-format-strings
 
-![Default formatting](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/DefaultFormatting.png)
+<img width="176"  alt="Default format string" src="https://github.com/user-attachments/assets/3d2dd85f-aae7-4287-96b6-2dfcd6d44f42" />
