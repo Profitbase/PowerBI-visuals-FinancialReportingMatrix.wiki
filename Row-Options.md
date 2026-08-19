@@ -26,4 +26,6 @@ To see and validate the "Is cost" value per row, you can add a custom column and
 
 
 You can use these values in formulas and conditional formatting, like this example:
-![image](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/assets/82056309/b9e067b3-f279-43bf-b7cc-de33fc1decbe)
+<img width="1226" alt="image" src="https://github.com/user-attachments/assets/e5d4fd6e-8c6c-4a20-b0cd-063e2ccf9ca5" />
+
+
