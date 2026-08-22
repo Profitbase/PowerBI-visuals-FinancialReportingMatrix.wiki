@@ -2,7 +2,7 @@
 
 Enabling the **Row grand total** option in the **Totals** section of the **Format** pane adds a grand total row to the bottom of the visual, containing the sum for each column.
 
-![Row grand totals](https://profitbasedocs.blob.core.windows.net/pbireportingmatrix/RowGrandTotals.png)
+<img width="846"  alt="Row grand totals" src="https://github.com/user-attachments/assets/bc75dbd0-ffb8-439c-88f6-faee630b6e65" />
 
 ***
 ### Freeze grand totals:
