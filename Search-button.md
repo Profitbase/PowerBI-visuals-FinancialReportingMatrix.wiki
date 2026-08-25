@@ -1,23 +1,45 @@
+# Search
+
 _Available from version 9.1.x.x_
 
-The Search feature lets users quickly locate specific rows in the matrix by keyword, without having to manually scan through the hierarchy. It's especially useful in large reports with deep row structures.
+Search helps report viewers find rows in large or deeply nested matrices. It can match both row
+labels and values in leaf or custom cells.
 
-### Enabling search
+## Enable search
 
-Go to **Format pane → Search** and toggle it on. This adds a search button to the visual's toolbar. The button can be styled the same way as other toolbar buttons.
+1. Select the visual and open **Format visual**.
+2. Open **Search** and turn it on.
+3. Configure the button position, size, border, background, and automatic-hide behavior as needed.
 
 ![Search toggle in format pane](https://github.com/user-attachments/assets/05634e0c-ff06-4e1d-a5fb-4ebce62ecd01)
 
-### Using search
+## Run a search
 
-Click the search button in the visual to open the search field.
+1. Click the Search button on the visual.
+2. Enter text, a number, or a percentage.
+3. Select **Apply**.
 
-Type any text or number into the field and press **Apply** to execute the search. The search will scan all row labels across the full hierarchy, automatically expanding levels to show matching rows along with their parent rows.
+Search checks:
 
-> **Note:** If Drill Down is enabled, search only scans the hierarchy levels currently visible — rows in collapsed levels are not included.
+- Row labels, without case sensitivity.
+- Values in leaf and custom cells.
+- Numeric values, including a small comparison tolerance.
+- Percentage input.
+- Display scaling and the cell's resolved format.
+- The report's decimal and thousand separators.
+
+When a child row matches, the visual keeps its ancestors visible and automatically expands the
+path needed to reveal the result.
 
 ![Search results in the matrix](https://github.com/user-attachments/assets/f4950c4d-2990-4b72-9064-9e6f4376204b)
 
-To clear an active search and return to the full table, click **Reset search**.
+> [!NOTE]
+> With native **Drill Down**, Power BI sends only the levels currently loaded for the active drill
+> position. Search cannot match rows that are not present in that data view.
+
+## Clear a search
+
+Select **Reset search** to remove the filter and return to the full table.
 
 ![Reset to default](https://github.com/user-attachments/assets/f0467fdb-fc84-40cc-8ca4-043f02c0d04d)
+
