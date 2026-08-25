@@ -56,11 +56,37 @@ formatting.
 
 Financial Reporting Matrix has two configuration surfaces:
 
-| Use the Power BI **Format pane** for | Use the visual's **Edit mode** for |
-| --- | --- |
-| Visual-wide defaults and feature toggles | Changes to a specific row, column, or cell |
-| Headers, grid, values, totals, and expansion settings | Custom rows, custom columns, formulas, and overrides |
-| Hide-empty behavior, Data limit, tooltips, and interaction buttons | Row or column styles, sign factor, hide commands, and conditional formatting |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Format pane
+
+Use this for **visual-wide settings**.
+
+- Visual-wide defaults and feature toggles
+- Headers, grid, values, totals, and expansion
+- Hide-empty behavior
+- Data limit
+- Tooltips and interaction buttons
+
+</td>
+<td width="50%" valign="top">
+
+### ✏️ Edit mode
+
+Use this for **specific rows, columns, or cells**.
+
+- Custom rows and columns
+- Formulas and overrides
+- Row and column styles
+- Sign factor
+- Hide commands
+- Conditional formatting
+
+</td>
+</tr>
+</table>
 
 As a rule: if the setting applies to the whole visual, look in the Format pane. If it applies to a
 selected row, column, or cell, enter Edit mode and use the context menu.
