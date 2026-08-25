@@ -44,7 +44,6 @@
 - [Custom subtotals (rows)](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Custom-subtotals-rows)
 - [Customize row styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles)
 - [Update all row styles](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-all-row-styles,--with-or-without-conditions)
-- [Update multiple rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-multiple-rows)
 - [Row Options](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Options)
 - [Hiding rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hiding-rows)
 - [Hide Row / Hierarchy](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-Row-and-Hide-Row-Hierarchy)
