@@ -161,10 +161,6 @@ The **Financial Reporting Matrix** is a Power BI custom visual by Profitbase for
     <td>Bulk apply styles, optionally filtered by rule.</td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-multiple-rows">Update multiple rows</a></b></td>
-    <td>Bulk edit properties across several rows at once.</td>
-  </tr>
-  <tr>
     <td><b><a href="https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Row-Options">Row Options</a></b></td>
     <td>Per-row configuration panel.</td>
   </tr>
