@@ -53,8 +53,10 @@
 |---|---|
 | **Embedded / Export host** | Premium is required when the visual runs inside an Embed or ExportReportHost environment |
 
-## Commenting
+## End user interaction buttons
 
 | Feature | Notes |
 |---|---|
-| **Commenting** | In-cell commenting / annotation feature |
+| **Commenting** | Add, view, and reply to comments attached to matrix cells or headers |
+| **Excel export** | Export the matrix to a formatted Excel workbook with expandable row hierarchy groups |
+| **Sort by** | Sort rows or columns by values in the matrix or by column header |
