@@ -1,5 +1,3 @@
-# Search
-
 _Available from version 9.1.x.x_
 
 Search helps report viewers find rows in large or deeply nested matrices. It can match both row
