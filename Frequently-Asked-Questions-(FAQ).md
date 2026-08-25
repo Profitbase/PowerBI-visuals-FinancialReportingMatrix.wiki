@@ -582,7 +582,7 @@ After using a helper column in the style condition (e.g. "Is Cost"), you can **h
 
 Yes — new from **v8.3**: in **edit mode**, hold the **Ctrl key** while selecting multiple rows, then apply changes to all of them as one. The **applied step** (in the Applied steps list) will contain information on all rows affected.
 
-*Learn more: [Update multiple rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Update-multiple-rows)*
+*Learn more: [Update multiple rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Customize-row-styles#update-multiple-rows)*
 
 ### What is "Set row options" and what does the "Is Cost" option do?
 
