@@ -76,6 +76,8 @@ Create a table with one row per report line. The income statement in the screens
 
 ![The Report Layout table in Power BI's Table view](https://github.com/user-attachments/assets/abacdbd0-215f-4b44-92ec-5761effa2020)
 
+`IsIncome` is an example of your own key, see [Your own keys](#your-own-keys). Leave it out if you don't need it.
+
 Relate the table to your chart of accounts so that each account belongs to one data row. In the example, the Account table has a `ReportLine` column that holds the line id (every sales account holds `IS01`):
 
 - **Report Layout[id]** (one) → **Account[ReportLine]** (many)
