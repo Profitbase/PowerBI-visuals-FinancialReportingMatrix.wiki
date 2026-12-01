@@ -1,4 +1,34 @@
-_available from v8.3.x_
+
+## Row header conditions
+_Available from version 9.2.0.0_
+
+You can apply formatting to values based on the name of the row they are on. This makes it easy to highlight specific report lines, such as "Gross profit" or every row that contains "Total", without writing a formula.
+
+To format values based on the row header, follow these steps:
+
+1. Ensure you are in Edit mode.
+
+2. Right-click the column header and choose **Add conditional formatting**.
+
+3. In the formatting pane under the **Conditions** section, select **Row header** from the dropdown.
+
+4. Choose a rule and the row(s) it should match:
+   * **Is** / **Is not:** Pick the row from the row list. The list shows the full row hierarchy, so you can pick a row on any level. **Is** formats only the row you picked, and **Is not** formats every row except it.
+   * **contains**, **does not contain**, **starts with**, **does not start with**, **ends with** and **does not end with:** Type the text to match. The rule is checked against the name of every row, so all rows with a matching name are formatted.
+
+5. Choose your formatting style and click **Apply**.
+
+### Row header conditions with Measure placement "In rows"
+
+Row header conditions also work when **Measure placement** is set to **In rows**. When you pick a row with **Is** or **Is not**, a second dropdown appears next to the row list. Leave it on **All measures** to format every measure row under the picked row, or select one measure to format only that measure row.
+
+### Things to note
+
+* **Row header** is only available under **Add conditional formatting**. It is not available for column header formatting (**Apply to** Column headers), or when the formatting is added to a custom column.
+* The **Row grand total** row is only listed when **Row grand total** is turned on.
+
+***
+
 
 ## Apply formatting to column headers:
 
@@ -30,8 +60,6 @@ Sequential lets you pick a number of color ranges and a color palette. Then sele
 
 
 
-_available from v8.2.x_
-
 ## Using Row Options as conditions:
 
 The conditions field has new options where you can chose to apply a formatting to cells based on selected row options:
@@ -44,7 +72,6 @@ The conditions field has new options where you can chose to apply a formatting t
 
 
 ## Improved formatting 
-_available from v8.1_
 
 Youtube tutorial:
 
@@ -103,7 +130,6 @@ To apply conditional formatting to a column, perform the following 3 steps:
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e423b4e3-4bab-49a6-9540-2ddd91f8ba6a" />
 
 ## Conditional Formatting using column index
-_Available from version 9.0.0.0_
 
 You can now apply formatting to a column based on its position (column index) rather than its name or data binding. This ensures your column formatting remains intact even if the column's name or underlying data changes over time.
 
