@@ -34,3 +34,20 @@ Clicking the **...** expands the group to show all enabled buttons:
 ![Group button expanded](https://github.com/user-attachments/assets/83158639-782b-40c0-862e-1bf3b96328ac)
 
 To collapse the buttons again, click **X**.
+
+---
+
+## Show format pane options
+_Available from version 9.2.0.0_
+
+The **Show format pane options** card lets you choose which of the button cards appear in the **Format pane**, so you can hide the ones a report does not use and keep the pane short. All cards are shown by default.
+
+| Setting | Card it shows or hides |
+|---|---|
+| **Download as Excel file** | The [Export to Excel](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Export-to-Excel) card |
+| **Commenting** | The [Commenting](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Commenting) card |
+| **Sort by** | The [Sort by](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Sorting-rows-columns) card |
+| **Search** | The [Search](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Search-button) card |
+| **Group button** | The [Group button](#group-button) card |
+
+Turning a setting OFF only hides the card in the Format pane. It does not turn the feature off: a button that is already enabled stays on the visual, with the settings it had. To remove a button from the visual, turn it off in its own card first, then hide the card.
