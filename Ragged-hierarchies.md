@@ -12,6 +12,14 @@ Enable this option if the intermediate columns are padded by copying the values 
 #### Hide blank  
 Enable this option if intermediate columns are padded with blank values.
 
+#### Rows with only one child
+_From version 9.2.0.0_
+
+If a row has only one child left after the padded levels are hidden, the row is shown without an extra subtotal row and without an expand icon. In earlier versions these rows got an extra subtotal row and an expand icon, and extra total columns could be shown.
+
+Ragged hierarchies can also be combined with [Stepped layout](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Stepped-layout) from version 9.2.0.0.
+
+
 ### Column Ragged Hierarchies
 _Available from version 9.0.0.0._
 
