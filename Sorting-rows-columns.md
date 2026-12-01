@@ -18,7 +18,7 @@ This option reorders all columns based on the numeric values of one specific row
 
 **Step 2:** Choose the **Column level** you want to apply sorting to. Sorting will be applied to this column level and all lower levels.
 
-**Step 3:** Select the row you want to base your sorting on.
+**Step 3:** Select the row you want to base your sorting on. The row list shows all levels of the row hierarchy.
 
 **Step 4:** Select the measure you want to base your sorting on. If you select **All**, the measures within each column are sorted independently, meaning their display order may vary across columns. If you select a specific measure, the overall column sorting is based solely on that measure, and it will consistently appear first under each column header.
 
@@ -43,6 +43,12 @@ This option reorders rows based on the values within a specific column.
 **Step 3:** Choose your **Order** (**Ascending** or **Descending**) and click **Apply**.
 
 *(Note: If the system encounters empty rows during sorting, it treats the values as zero).*
+
+## Sorting is saved with the report
+_Available from version 9.2.0.0_
+
+The sorting you apply is saved with the report. It stays in place when you switch between report pages, after you publish the report, and when you drill down.
+
 
 ## Format sort button
 * **Hide icon:** Toggle this option on to hide the sort icon until the user hovers over the visual.
