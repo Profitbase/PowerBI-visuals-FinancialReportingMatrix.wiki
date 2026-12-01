@@ -11,9 +11,7 @@ You can customize both rows from the Power BI data model and custom subtotal row
 The visual supports the built-in Total, Subtotal, KPI, Bold, Overline, and Underline styles, plus
 six reusable custom slots: **Custom 1** through **Custom 6**.
 
-If you select a custom style that has not been configured yet, the visual shows a warning. Define
-that style in the matching Style card in the Power BI Format pane, or supply it through a report
-theme.
+If you select a custom style that has not been configured yet, the visual shows a warning in the bottom-right corner: _"This option is not configured yet. Please set it up in the configuration panel."_ Define that style in the matching Style card in the Power BI Format pane, or supply it through a report theme.
 
 Applied steps run in order. A later column or conditional-formatting step can override a row style
 for the cells where the two overlap.
