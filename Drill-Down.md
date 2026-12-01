@@ -19,3 +19,10 @@ While drill down can significantly improve performance, it only works with the *
 * **Expansion Icons:** If you have multiple fields added to the **Rows** bucket of the visual, the expansion symbol (+/-) will continue to show even if there is no lower level for that specific row.
 
 * **Custom Totals and Calculations:** Because Drill Down does not load the underlying hidden data, parent totals might look different from the full dataset value if you have added custom rows or custom calculations to the visual.
+
+
+* **No rows visible:** _From version 9.2.0.0._ Drill down only loads rows that have data. If drill down is on but no rows are visible, a notification in the bottom-right corner explains how to fix it (shown in Edit mode):
+
+  > _Drill down is on, but no rows are visible. Right-click each row field → enable "Show items with no data" and turn off "Hide empty rows" in the format pane._
+
+  To fix it, right-click each field in the **Rows** bucket and select **Show items with no data**, then turn off [Hide empty rows](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Hide-empty-rows) in the Format pane.
