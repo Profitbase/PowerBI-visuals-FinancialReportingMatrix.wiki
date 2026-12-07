@@ -1,14 +1,10 @@
-All actions you perform when you are in edit mode are added as steps to the Applied Steps list. The order of the steps matter, because they are applied in the order they appear in the list. 
+All actions you perform when you are in edit mode are added as steps to the Applied Steps list. The order of the steps matter, because they are applied in the order they appear in the list. Each step only sees the steps above it. A step cannot use anything that a step further down the list creates or changes. If one step depends on another, put the step it depends on higher in the list.
 
 **Example**
 
-If you add a step that sets the style for a row and then in a later step sets a style for a column, the column will override row style for the cells in that column.
+If two steps style the same row, the later step wins. For example, if the first step makes the row bold and the second step gives it a color but no bold, the row is colored and not bold. Move the bold step below the color step and the row is bold again.
 
-You can **move a step up and down** in the Applied steps list by selecting it and then use the Up/Down buttons at the top to change the order.
-
-You can **delete** a step by selecting or hovering the step, and then press the X next to it.
-
-To **edit** an existing step, simply select it in the Applied steps list.
+A row style and a conditional format are different: both are applied, and their order in the list does not decide which one you see.
 
 
 ***
