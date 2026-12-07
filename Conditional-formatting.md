@@ -78,7 +78,16 @@ Youtube tutorial:
 [![Watch the video](https://img.youtube.com/vi/Qxf4rWwtdoE/0.jpg)](https://www.youtube.com/watch?v=Qxf4rWwtdoE)
 
 
+#### Adding a second condition
 
+Click **Add Optional Condition** and choose either **Add Condition** (a second condition built from the dropdowns) or **Add Formula Condition** (a condition written as a formula). Then choose **AND** or **OR** to combine the two conditions.
+
+In a formula condition:
+
+- Click the columns in the table to insert them. Do not type column names or IDs.
+- Write numbers without a thousands separator: `1022`, not `1,022`.
+
+If you don't, the condition matches nothing and the rule doesn't format any cells.
 
 
 
