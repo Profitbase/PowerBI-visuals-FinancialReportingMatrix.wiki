@@ -91,6 +91,7 @@ Chooses a style based on the current value when used in an appropriate formattin
 - If a formula returns `NaN`, first check for null values or division by zero and review the exact
   row and column references. `NZ` converts null or empty values to zero; use `ISNULLORZERO` when a
   zero denominator must be handled explicitly.
+- Write function names with no space before the bracket: `ABS(x)`, not `ABS (x)`. With a space, the function is not recognised and no error is shown. A custom row shows empty cells, and a column formula leaves the column unchanged.
 
 See [Applied steps](https://github.com/Profitbase/PowerBI-visuals-FinancialReportingMatrix/wiki/Applied-steps)
 for editing, ordering, searching, renaming, and deleting saved steps.
